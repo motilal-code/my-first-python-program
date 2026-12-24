@@ -1,2 +1,4 @@
-# my-first-python-program
-My first Python coding project
+name = "My first Python coding project."
+
+print("Hello, " + name)
+print("Welcome to my GitHub journey!")
